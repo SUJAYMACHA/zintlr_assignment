@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Colours sampled from the design. Each one becomes a Tailwind class,
+   e.g. --color-brand gives bg-brand, text-brand and border-brand. */
+@theme {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --color-brand: #5d5fef;
+  --color-brand-dark: #4a4cd9;
+  --color-brand-light: #7879f1;
+  --color-brand-soft: #f0eefd;
+  --color-ink: #25213b;
+  --color-ink-soft: #3d4851;
+  --color-muted: #6f6e7a;
+  --color-line: #dedee7;
+  --color-header: #f2f2fb;
+  --color-page: #f7f7fb;
+  --color-sidebar: #1d1c39;
+  --color-danger: #bd4a4b;
+  --color-success: #2b8a4b;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+}
+
+@layer base {
+  /* One visible keyboard focus style for every control. */
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

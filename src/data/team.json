@@ -1,0 +1,41 @@
+{
+  "currentUserId": "m1",
+  "members": [
+    { "id": "m1", "name": "Aarav Mehta", "email": "aarav@example.com", "role": "Manager", "addedOn": "2026-01-12" },
+    { "id": "m2", "name": "Harsh Patel", "email": "harsh@example.com", "role": "Manager", "addedOn": "2026-07-06" },
+    { "id": "m3", "name": "Priya Nair", "email": "priya@example.com", "role": "Admin", "addedOn": "2026-02-03" },
+    { "id": "m4", "name": "Justin Thomas", "email": "justin.t@example.com", "role": "Member", "addedOn": "2026-03-18" },
+    { "id": "m5", "name": "Justin Roy", "email": "justin.r@example.com", "role": "Member", "addedOn": "2026-04-22" },
+    { "id": "m6", "name": "Atharv Kulkarni", "email": "atharv@example.com", "role": "Admin", "addedOn": "2026-08-19" },
+    { "id": "m7", "name": "Sara Khan", "email": "sara@example.com", "role": "Member", "addedOn": "2026-09-07" },
+    { "id": "m8", "name": "Dev Shah", "email": "dev@example.com", "role": "Member", "addedOn": "2026-10-30" }
+  ],
+  "ledger": {
+    "purchased": { "lookup": 1000, "personality": 500, "domainSearch": 300, "localSearch": 400, "lists": 100, "tagTypes": 60 },
+    "used": {
+      "m1": { "lookup": 140, "personality": 52, "domainSearch": 31, "localSearch": 44, "lists": 12, "tagTypes": 6 },
+      "m2": { "lookup": 90, "personality": 38, "domainSearch": 50, "localSearch": 21, "lists": 9, "tagTypes": 4 },
+      "m3": { "lookup": 75, "personality": 60, "domainSearch": 12, "localSearch": 18, "lists": 6, "tagTypes": 3 },
+      "m4": { "lookup": 100, "personality": 22, "domainSearch": 17, "localSearch": 35, "lists": 4, "tagTypes": 5 },
+      "m5": { "lookup": 32, "personality": 14, "domainSearch": 9, "localSearch": 0, "lists": 2, "tagTypes": 1 },
+      "m6": { "lookup": 41, "personality": 19, "domainSearch": 8, "localSearch": 26, "lists": 10, "tagTypes": 2 },
+      "m7": { "lookup": 12, "personality": 7, "domainSearch": 3, "localSearch": 11, "lists": 1, "tagTypes": 0 },
+      "m8": { "lookup": 0, "personality": 4, "domainSearch": 0, "localSearch": 2, "lists": 0, "tagTypes": 0 }
+    }
+  },
+  "settings": {
+    "enabled": true,
+    "unallocatedAccess": true,
+    "allocated": {
+      "m1": { "lookup": 200, "personality": 80, "domainSearch": 60, "localSearch": 80, "lists": 20, "tagTypes": 10 },
+      "m2": { "lookup": 150, "personality": 80, "domainSearch": 50, "localSearch": 60, "lists": 15, "tagTypes": 10 },
+      "m3": { "lookup": 120, "personality": 60, "domainSearch": 40, "localSearch": 50, "lists": 15, "tagTypes": 10 },
+      "m4": { "lookup": 100, "personality": 50, "domainSearch": 30, "localSearch": 50, "lists": 10, "tagTypes": 5 },
+      "m5": { "lookup": 80, "personality": 50, "domainSearch": 30, "localSearch": 40, "lists": 10, "tagTypes": 5 },
+      "m6": { "lookup": 80, "personality": 40, "domainSearch": 30, "localSearch": 40, "lists": 10, "tagTypes": 5 },
+      "m7": { "lookup": 60, "personality": 30, "domainSearch": 20, "localSearch": 30, "lists": 5, "tagTypes": 5 },
+      "m8": { "lookup": 40, "personality": 20, "domainSearch": 10, "localSearch": 20, "lists": 5, "tagTypes": 0 }
+    },
+    "formerUsed": { "lookup": 120, "personality": 45, "domainSearch": 2, "localSearch": 0, "lists": 0, "tagTypes": 0 }
+  }
+}
