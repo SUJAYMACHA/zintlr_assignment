@@ -2,7 +2,7 @@
 
 A page where a team manager shares purchased credits among team members. Built with Next.js (App Router), TypeScript, Redux Toolkit and Tailwind CSS.
 
-**Live demo:** _add Vercel link_
+**Live demo:** https://zintlrassignment.vercel.app/
 
 ![The Manage Team page](docs/screenshot.png)
 
